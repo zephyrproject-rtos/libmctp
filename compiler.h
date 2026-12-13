@@ -3,7 +3,7 @@
 #define _COMPILER_H
 
 #ifndef __unused
-#define __unused __attribute__((unused))
+#define __unused __attribute__((__unused__))
 #endif
 
 #endif
